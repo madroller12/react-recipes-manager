@@ -50,7 +50,7 @@ export function RecipeProvider({ children }: { children: ReactNode }) {
     </Context.Provider>
   );
 }
-
+// eslint-disable-next-line react-refresh/only-export-components
 export function useRecipes() {
   const ctx = useContext(Context);
   if (!ctx) throw new Error('useRecipes deve essere dentro RecipeProvider');
