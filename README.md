@@ -1,6 +1,10 @@
 # React Recipes Manager
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge)](https://madroller12.github.io/react-recipes-manager/)
+
 A Single Page Application (SPA) built with React, TypeScript, and Vite for managing and organizing culinary recipes. This project demonstrates component-driven architecture, global state management using React Context, client-side routing, and type-safe data modeling.
+
+🔗 **Live Preview:** [https://madroller12.github.io/react-recipes-manager/](https://madroller12.github.io/react-recipes-manager/)
 
 ## Overview
 
@@ -41,33 +45,3 @@ The application provides a comprehensive dashboard for users to view, search, in
 ├── package.json             # Project dependencies and scripts
 ├── tsconfig.json            # TypeScript compiler configuration
 └── vite.config.ts           # Vite build configuration
-```
-
-## Installation and Setup
-
-1. Clone the repository:
-```bash
-git clone [https://github.com/madroller12/react-recipes-manager.git](https://github.com/madroller12/react-recipes-manager.git)
-```
-
-2. Navigate to the project directory:
-```bash
-cd react-recipes-manager
-```
-
-3. Install project dependencies:
-```bash
-npm install
-```
-
-4. Start the local development server:
-```bash
-npm run dev
-```
-
-## Production Build
-
-To generate an optimized production build, run:
-```bash
-npm run build
-```
